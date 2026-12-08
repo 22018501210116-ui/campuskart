@@ -1,0 +1,7 @@
+{
+  "menu": [
+    { "item": "Samosa", "price": 15 },
+    { "item": "Masala Dosa", "price": 60 },
+    { "item": "Cold Coffee", "price": 40 }
+  ]
+}
