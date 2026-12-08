@@ -3,5 +3,9 @@
     { "item": "Samosa", "price": 15 },
     { "item": "Masala Dosa", "price": 60 },
     { "item": "Cold Coffee", "price": 40 }
+  ],
+  "combos": [
+    { "name": "Snack Combo", "items": ["Samosa", "Cold Coffee"], "price": 50 },
+    { "name": "Meal Combo", "items": ["Masala Dosa", "Cold Coffee"], "price": 90 }
   ]
 }
